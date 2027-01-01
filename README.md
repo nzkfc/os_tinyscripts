@@ -67,3 +67,7 @@ The four seat buttons show **Coming Soon**. Seat moving stays disabled until I f
 ## Credits
 
 The seatbelt sounds come from `qbx_seatbelt`, which is licensed under GPL-3.0.
+
+## Licence
+
+Free to use and share, never to be sold. See [LICENSE](LICENSE). The seatbelt sounds are not covered by it.
