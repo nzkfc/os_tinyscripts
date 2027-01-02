@@ -17,6 +17,32 @@ Author: nzkfc. Version: 1.0.0.
 
 Each script has its own `enabled` setting in `config.lua`.
 
+## Server settings (`config.cfg`)
+
+ZexM keeps some game functions off until the server owner turns them on. Without these lines the scripts still load, but the features below do nothing or only partly work. Add the ones you want to `config.cfg`, then restart the server:
+
+```cfg
+set 6m_voiture_script 1
+set 6m_animations 1
+set 6m_natives_joueur 1
+set 6m_attache_personnage 1
+
+# Read the warning below before turning this on
+set 6m_natives_jeu 1
+```
+
+| Setting | Script | What it turns on |
+|---|---|---|
+| `6m_voiture_script` | Vehicle menu | Headlights, high beam, indicators and hazards. Also headlights going off when you get out, and getting out with them left on. |
+| `6m_animations` | Vehicle push | The pushing animation. Without it you can still push, but your character does not play the pose. |
+| `6m_natives_joueur` | Seatbelt | Your character going limp when the script throws you out in a crash. Without it you are still thrown out. |
+| `6m_attache_personnage` | Vehicle push | Holding your character against the vehicle. Without it, pushing stops with "Could not grab the vehicle". |
+| `6m_natives_jeu` | Vehicle menu, seatbelt, vehicle push | The interior light. Extra protection that helps keep a belted player in the seat, and passing through your own vehicle when thrown out. Releasing the handbrake of a pushed vehicle. |
+
+> **Warning: `6m_natives_jeu` may close the game.** It turns on 193 game functions at once, and ZexM says none of them has been played yet and one of them may close the game. Try it on a test server first, and do not use it on an open server yet. If games start closing, set it to `0`. You lose only the features in its row above.
+
+These settings apply to the whole server, not only to `os_tinyscripts`.
+
 ## Vehicle push (`Config.VehiclePush`)
 
 - Push a vehicle from the front or the back.
